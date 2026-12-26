@@ -1,6 +1,6 @@
 # urdu-not-hindi
 
-**You speak Urdu. Your AI answers in Hindi. This free skill and prompt pack helps fix that.**
+**Stop AI from answering Urdu speakers in Hindi.** Free skill and copy-paste prompt for Claude, ChatGPT and Gemini. Urdu and Roman Urdu.
 
 *Aap Urdu bolte hain aur AI Hindi mein jawab deta hai? Ye free skill us masle ko kam karne ke liye hai.*
 
@@ -39,3 +39,7 @@ Found a Hindi word slipping through, or a setting that changed? [Open an issue](
 3. Phir bhi Hindi aaye to issue kholein, hum list behtar karenge.
 
 MIT License. Started by Muhammad Zeeshan (Zee.Sy Tech), Karachi.
+
+## Keeping it up to date
+
+Saw Hindi slip through? Open an issue with the exact text. The `urdu-maintainer` agent in `.claude/agents/` turns reports into word-list fixes and tests; a person approves before anything is published.
