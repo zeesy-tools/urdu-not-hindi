@@ -1,0 +1,7 @@
+{
+  "name": "urdu-not-hindi",
+  "owner": { "name": "Muhammad Zeeshan" },
+  "plugins": [
+    { "name": "urdu-not-hindi", "source": "./", "description": "Keep AI replies in Urdu or Roman Urdu, never Hindi or Devanagari." }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "urdu-not-hindi",
+  "description": "Keep AI replies in Urdu or Roman Urdu, never Hindi or Devanagari.",
+  "version": "1.0.0",
+  "author": { "name": "Muhammad Zeeshan" },
+  "license": "MIT",
+  "repository": "https://github.com/zeesyy/urdu-not-hindi"
+}

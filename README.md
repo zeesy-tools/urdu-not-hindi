@@ -1,45 +1,79 @@
 # urdu-not-hindi
 
-**Stop AI from answering Urdu speakers in Hindi.** Free skill and copy-paste prompt for Claude, ChatGPT and Gemini. Urdu and Roman Urdu.
+**Stop AI from answering Urdu speakers in Hindi.** A free skill and copy-paste prompt for Claude, ChatGPT, Gemini and coding agents.
 
-*Aap Urdu bolte hain aur AI Hindi mein jawab deta hai? Ye free skill us masle ko kam karne ke liye hai.*
+[![test](https://github.com/zeesyy/urdu-not-hindi/actions/workflows/test.yml/badge.svg)](https://github.com/zeesyy/urdu-not-hindi/actions/workflows/test.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-## Why it happens
+*Aap Urdu bolte hain aur AI Hindi mein jawab deta hai? Neeche wala text copy karein aur apne AI mein paste kar dein.*
 
-- Spoken everyday Urdu and Hindi sound nearly the same, so speech recognition can write your Urdu in Hindi script.
-- Models can leak Devanagari into Urdu text ([research](https://arxiv.org/abs/2609.10758)).
-- Settings and one-line instructions often do not cover voice, captions and files.
+## 30-second fix (no install)
 
-## Fix it in 3 steps
+Paste this into ChatGPT custom instructions, Gemini saved info or Claude preferences:
 
-1. **Microphone:** set the app's voice language to Urdu. [How](docs/voice-settings.md)
-2. **Assistant:** paste a [ready prompt](prompts/paste-anywhere.md), or install the skill.
-3. **Files you publish:** check them: `python3 skills/urdu-not-hindi/scripts/check_hindi.py yourfile.srt`
+```
+My language is Urdu, not Hindi. Reply only in Roman Urdu (Urdu written in English letters) or in English if I ask.
+Never use Devanagari script anywhere: replies, voice transcripts, captions, plans, files.
+If my voice message is transcribed in Hindi/Devanagari, treat it as Urdu and answer in Roman Urdu.
+Use Urdu words: shukriya (not dhanyavaad), masla (not samasya), sawaal (not prashn), madad (not sahayata), istemal (not prayog), lekin (not parantu).
+Write Hindi only if I explicitly ask for Hindi.
+```
+
+Urdu script version: [prompts/paste-anywhere.md](prompts/paste-anywhere.md)
+
+## What it should look like
+
+Illustrative example:
+
+| You write | Without | With |
+|---|---|---|
+| `meri website slow hai` | `आपकी समस्या...` | `Aap ka masla samajh gaya...` |
 
 ## Install the skill
 
-- **Claude app:** download this repo as ZIP, zip the `skills/urdu-not-hindi` folder, and upload it under Skills.
-- **Claude Code:** copy `skills/urdu-not-hindi` into `~/.claude/skills/`.
-- **Other agents that read SKILL.md:** copy the same folder into their skills directory.
+**Claude Code**
+
+```
+/plugin marketplace add zeesyy/urdu-not-hindi
+/plugin install urdu-not-hindi@urdu-not-hindi
+```
+
+**Codex, Cursor and other agents that read SKILL.md**
+
+```
+npx skills add zeesyy/urdu-not-hindi
+```
+
+**Claude app:** download [urdu-not-hindi.skill](https://github.com/zeesyy/urdu-not-hindi/releases/latest) and upload it under Skills.
+
+## Also fix your microphone
+
+A skill cannot change speech-to-text. Set the app's voice language to Urdu: [how](docs/voice-settings.md). Building your own app? [docs/developers.md](docs/developers.md)
+
+## Check files before you publish
+
+```
+python3 skills/urdu-not-hindi/scripts/check_hindi.py subtitles.srt
+```
+
+It flags Devanagari and common Hindi words.
+
+## Why this happens
+
+- Spoken everyday Urdu and Hindi sound nearly the same, so speech recognition can write Urdu in Hindi script.
+- Models can leak Devanagari into Urdu text ([research](https://arxiv.org/abs/2609.10758)).
 
 ## Honest limits
 
-- It lowers Hindi mistakes. It cannot promise zero.
-- It cannot change an app's speech-to-text or voice accent. That needs the app settings, or a fix from the AI company.
-- The skill has not yet been measured across models. Test reports are welcome.
+- It aims to reduce Hindi mistakes. It cannot promise zero.
+- It cannot change an app's transcription or voice accent.
+- It has not yet been measured across models. Test reports are welcome.
 
 ## Help out
 
-Found a Hindi word slipping through, or a setting that changed? [Open an issue](../../issues) with the app, what you said and what came back (remove private details). If this helped you, a star helps other Urdu speakers find it.
+Saw Hindi slip through? [Open an issue](https://github.com/zeesyy/urdu-not-hindi/issues/new/choose). Reports become word-list fixes; a person approves each change. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Roman Urdu mein
-
-1. App mein voice ki zubaan **Urdu** set karein.
-2. `prompts/paste-anywhere.md` wala text apne AI mein paste karein, ya skill install karein.
-3. Phir bhi Hindi aaye to issue kholein, hum list behtar karenge.
+If this helped, **star the repo** so other Urdu speakers can find it, and share it with one friend.
 
 MIT License. Started by Muhammad Zeeshan (Zee.Sy Tech), Karachi.
-
-## Keeping it up to date
-
-Saw Hindi slip through? Open an issue with the exact text. The `urdu-maintainer` agent in `.claude/agents/` turns reports into word-list fixes and tests; a person approves before anything is published.
