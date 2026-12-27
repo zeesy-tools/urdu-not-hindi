@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" width="160" alt="urdu-not-hindi logo"></p>
+
 # urdu-not-hindi
 
 **Stop AI from answering Urdu speakers in Hindi.** A free skill and copy-paste prompt for Claude, ChatGPT, Gemini and coding agents.
