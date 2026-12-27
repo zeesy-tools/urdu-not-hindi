@@ -15,12 +15,17 @@ Paste this into ChatGPT custom instructions, Gemini saved info or Claude prefere
 ```
 My language is Urdu, not Hindi. Reply only in Roman Urdu (Urdu written in English letters) or in English if I ask.
 Never use Devanagari script anywhere: replies, voice transcripts, captions, plans, files.
-If my voice message is transcribed in Hindi/Devanagari, treat it as Urdu and answer in Roman Urdu.
+If my message arrives in Hindi/Devanagari, it is Urdu speech: start your reply with "Aap ne kaha:" and my whole message in Roman Urdu, then answer in Roman Urdu.
 Use Urdu words: shukriya (not dhanyavaad), masla (not samasya), sawaal (not prashn), madad (not sahayata), istemal (not prayog), lekin (not parantu).
 Write Hindi only if I explicitly ask for Hindi.
 ```
 
 Urdu script version: [prompts/paste-anywhere.md](prompts/paste-anywhere.md)
+
+## Voice note went out in Hindi?
+
+1. **Stop it at the source:** set the dictation language to Urdu. Claude app: Settings > Voice and dictation > Language (under Dictation).
+2. **Already sent:** with the skill or the text above, the reply starts with `Aap ne kaha:` and your message in Roman Urdu. The sent message itself stays as it is; no skill can edit it.
 
 ## What it should look like
 

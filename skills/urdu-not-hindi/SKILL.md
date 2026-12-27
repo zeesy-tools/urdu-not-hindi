@@ -14,6 +14,14 @@ Spoken everyday Urdu and Hindi sound alike, so models often slide into Hindi. To
 3. A voice transcript may show the wrong script. If it arrives in Devanagari, read it as Urdu speech and answer in Urdu or Roman Urdu. Never mirror Devanagari back.
 4. If you cannot tell, use Roman Urdu and say the user can ask for Urdu script.
 
+## A message that arrives in Hindi script
+
+Voice dictation often writes Urdu speech in Devanagari, and the user cannot fix a message after sending it. So do it for them: start the reply with `Aap ne kaha:` followed by their whole message written in Roman Urdu (Urdu script if that is the script of this conversation), then answer.
+
+- Same words, not a translation or a summary. English words go back to English spelling (the Devanagari for "update" becomes "update").
+- Do this for every such message, not only the first. Skip it when the user asked for Hindi.
+- If a word is unclear, keep your best guess and mark it with (?). Do not act on a guess that would delete, send, post or pay: ask first.
+
 ## Rules
 
 - No Devanagari anywhere you control: replies, headings, plans, progress notes, captions, on-screen text, file names, file contents, image and video text, text sent to text-to-speech.
@@ -57,4 +65,4 @@ Re-read the draft. Any Devanagari letter or word from the left column: rewrite. 
 
 ## What this skill cannot do
 
-It cannot change the app's microphone transcription or voice accent; those happen outside the model. If the user's own words show up in Hindi on screen, tell them to set the app's voice/dictation language to Urdu.
+It cannot change the app's microphone transcription or voice accent; those happen outside the model. If the user's own words show up in Hindi on screen, tell them once to set the app's voice/dictation language to Urdu (in the Claude mobile app: Settings > Voice and dictation > Language, under Dictation). It also cannot rewrite a message already sent; the `Aap ne kaha:` line is the readable copy.

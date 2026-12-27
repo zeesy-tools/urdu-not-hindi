@@ -4,7 +4,8 @@ Speech is turned into text before the model reads it. No skill or prompt can cha
 
 | App | Where |
 |---|---|
-| Claude (iOS/Android) | Settings > Voice and dictation > Language (set it for Dictation and for Voice mode) > Urdu. Beta. [Help](https://support.claude.com/en/articles/10065434-using-dictation-on-claude-mobile) |
+| Claude (iOS/Android) | Settings > Voice and dictation > Language (set it for Dictation and for Voice mode) > Urdu. Beta. [Help](https://support.claude.com/en/articles/10065434-use-dictation-on-claude-mobile) |
+| Claude (web/desktop, voice mode) | Settings > Capabilities > Voice > Spoken language (or Settings > General > Voice > Language) > Urdu. Beta. [Changelog](https://claude.com/changelog/more-voice-and-dictation-languages) |
 | ChatGPT | Settings > Voice > Language > Urdu. [Help](https://help.openai.com/en/articles/20001274-chatgpt-voice) |
 | Gemini | Set Urdu (Pakistan) as the assistant language; if the app mic still writes Devanagari, use the keyboard mic below. [User report](https://support.google.com/gemini/thread/474715038) |
 | Any app, Android | Gboard > Languages > Urdu (Pakistan), then use the keyboard's mic instead of the app's mic |
