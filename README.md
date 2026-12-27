@@ -50,7 +50,7 @@ Illustrative example:
 npx skills add zeesyy/urdu-not-hindi
 ```
 
-**Claude app:** download [urdu-not-hindi.skill](https://github.com/zeesyy/urdu-not-hindi/releases/latest) and upload it under Skills.
+**Claude app:** download [urdu-not-hindi.skill](https://github.com/zeesyy/urdu-not-hindi/raw/main/dist/urdu-not-hindi.skill) and upload it under Skills.
 
 ## Also fix your microphone
 
