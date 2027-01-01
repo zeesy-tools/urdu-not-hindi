@@ -4,7 +4,7 @@
 
 **Stop AI from answering Urdu speakers in Hindi.** A free skill and copy-paste prompt for Claude, ChatGPT, Gemini and coding agents.
 
-[![test](https://github.com/urdu-tools/urdu-not-hindi/actions/workflows/test.yml/badge.svg)](https://github.com/urdu-tools/urdu-not-hindi/actions/workflows/test.yml)
+[![test](https://github.com/zeesy-tools/urdu-not-hindi/actions/workflows/test.yml/badge.svg)](https://github.com/zeesy-tools/urdu-not-hindi/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -57,17 +57,17 @@ Illustrative examples:
 **Claude Code**
 
 ```
-/plugin marketplace add urdu-tools/urdu-not-hindi
+/plugin marketplace add zeesy-tools/urdu-not-hindi
 /plugin install urdu-not-hindi@urdu-not-hindi
 ```
 
 **Codex, Cursor and other agents that read SKILL.md**
 
 ```
-npx skills add urdu-tools/urdu-not-hindi
+npx skills add zeesy-tools/urdu-not-hindi
 ```
 
-**Claude app:** download [urdu-not-hindi.skill](https://github.com/urdu-tools/urdu-not-hindi/raw/main/dist/urdu-not-hindi.skill) and upload it under Skills.
+**Claude app:** download [urdu-not-hindi.skill](https://github.com/zeesy-tools/urdu-not-hindi/raw/main/dist/urdu-not-hindi.skill) and upload it under Skills.
 
 ## Also fix your microphone
 
@@ -94,8 +94,8 @@ It flags Devanagari and common Hindi words.
 
 ## Help out
 
-Saw Hindi slip through? [Open an issue](https://github.com/urdu-tools/urdu-not-hindi/issues/new/choose). Reports become word-list fixes; a person approves each change. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Saw Hindi slip through? [Open an issue](https://github.com/zeesy-tools/urdu-not-hindi/issues/new/choose). Reports become word-list fixes; a person approves each change. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 If this helped, **star the repo** so other Urdu speakers can find it, and share it with one friend.
 
-MIT License. Started by Muhammad Zeeshan (Zee.Sy Tech), Karachi.
+MIT License. Started by Muhammad Zeeshan (ZeeSy Tech), Karachi.
