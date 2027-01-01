@@ -98,4 +98,6 @@ Saw Hindi slip through? [Open an issue](https://github.com/zeesy-tools/urdu-not-
 
 If this helped, **star the repo** so other Urdu speakers can find it, and share it with one friend.
 
+[More from ZeeSy Tools](https://github.com/zeesy-tools)
+
 MIT License. Started by Muhammad Zeeshan (ZeeSy Tech), Karachi.
